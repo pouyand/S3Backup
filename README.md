@@ -3,7 +3,7 @@
 A PHP CLI script that:
 
 * Creates official **cPanel full account backups** using `/scripts/pkgacct`
-* Uploads backups to **Arvan Object Storage (S3-compatible)**
+* Uploads backups to **Object Storage (S3-compatible)**
 * Organizes backups inside **date-based folders (YYYYMMDD)**
 * Lists backup files stored in S3
 * Deletes backups by date
